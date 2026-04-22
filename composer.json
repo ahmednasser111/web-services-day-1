@@ -1,0 +1,9 @@
+{
+    "name": "yousry/web-services-day-1",
+    "description": "Simple PHP product catalog consuming DummyJSON API",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.9"
+    }
+}
